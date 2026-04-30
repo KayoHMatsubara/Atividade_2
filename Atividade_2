@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgroDrone Summit 2026</title>
+    <style>
+        :root {
+            --green: #2E8B57; /* SeaGreen - Natureza */
+            --earth: #8B4513; /* SaddleBrown - Terra */
+            --light: #F5F5DC; /* Bege Claro */
+            --dark: #2F4F4F; /* DarkSlateGray */
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0; padding: 0; background-color: var(--light); color: var(--dark);
+        }
+        header {
+            background: linear-gradient(135deg, var(--green), var(--dark));
+            color: white; padding: 3rem 2rem; text-align: center;
+        }
+        header h1 { font-size: 3rem; margin: 0; letter-spacing: 2px; }
+        nav { background-color: var(--earth); display: flex; justify-content: center; padding: 1rem; }
+        nav a { color: white; text-decoration: none; margin: 0 20px; font-weight: bold; text-transform: uppercase; }
+        nav a:hover { color: #ccc; }
+        section { padding: 4rem 10%; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; margin-top: 2rem; }
+        .card { background: white; padding: 20px; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.05); border-top: 5px solid var(--green); }
+        .cta-button {
+            display: inline-block; background-color: var(--earth); color: white;
+            padding: 15px 30px; text-decoration: none; border-radius: 5px; font-size: 1.2rem; font-weight: bold; margin-top: 20px;
+        }
+        footer { background-color: var(--dark); color: white; text-align: center; padding: 2rem; margin-top: 2rem; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>AgroDrone Summit 2026</h1>
+        <p>Inovação, Mapeamento Aéreo e o Futuro da Sustentabilidade (Fome Zero)</p>
+        <a href="#inscricao" class="cta-button">Inscreva-se Gratuitamente</a>
+    </header>
+    <nav>
+        <a href="#proposito">Nosso Propósito</a>
+        <a href="#programacao">Programação</a>
+        <a href="#inscricao">Inscrições</a>
+    </nav>
+    <section id="proposito">
+        <h2>Agricultura de Precisão para um Mundo sem Fome</h2>
+        <p>O <strong>AgroDrone Summit 2026</strong> nasce da urgência em conectar a análise de dados com as necessidades reais do campo. Ao utilizar VANTs (Veículos Aéreos Não Tripulados) para o mapeamento detalhado de safras, conseguimos identificar pragas precocemente, otimizar a irrigação e prever a produtividade com precisão milimétrica.</p>
+        <p>Nossa missão é mostrar como os estudantes de Análise e Desenvolvimento de Sistemas podem atuar diretamente no projeto global <strong>Fome Zero</strong>. Transformamos pixels e dados capturados por drones em inteligência acionável, reduzindo o desperdício de insumos e garantindo maior segurança alimentar.</p>
+    </section>
+    <section id="programacao" style="background: white;">
+        <h2>Agenda Híbrida</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Sexta-feira | Abertura</h3>
+                <p><strong>18:00</strong> - Painel: O papel da TI na meta Fome Zero.</p>
+                <p><strong>20:00</strong> - Exposição de Drones.</p>
+            </div>
+            <div class="card">
+                <h3>Sábado | Mão na Massa</h3>
+                <p><strong>10:00</strong> - Workshop: Processamento de Imagens com Python.</p>
+                <p><strong>15:00</strong> - Simulação de Voo Integrado.</p>
+            </div>
+            <div class="card">
+                <h3>Domingo | Encerramento</h3>
+                <p><strong>09:00</strong> - Pitch de Projetos Acadêmicos.</p>
+                <p><strong>12:00</strong> - Premiação e Networking.</p>
+            </div>
+        </div>
+    </section>
+    <section id="inscricao" style="text-align: center;">
+        <h2>Junte-se à Revolução AgroTech</h2>
+        <p>Garanta sua vaga nos workshops e assista às palestras ao vivo ou presencialmente.</p>
+        <a href="#" class="cta-button" style="background-color: var(--green);">Preencher Formulário</a>
+    </section>
+    <footer>
+        <p>Hub de Tecnologia Cruzeiro do Sul - Todos os direitos reservados.</p>
+    </footer>
+</body>
+</html>
